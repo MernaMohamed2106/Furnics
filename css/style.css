@@ -1,0 +1,941 @@
+:root{
+    --main-font:700 16px /1.6 "Oswald", sans-serif;
+    --second-font:400 16px/1.4 "Roboto", sans-serif;
+    --background-color:  rgba(246, 245, 242);
+    --hover-color: #787D62;
+    --nav-font-color: rgb(197, 197, 197);
+}
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+  }
+
+body{
+    background-color: var(--background-color);
+    overflow-x: hidden;
+}
+
+ .title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10px;
+}
+ .title h1{
+     font-size: 65px;
+    font-weight: 100;
+    letter-spacing: 4px;
+}
+ 
+
+.title .btn{
+ width: 200px;
+ padding: 19px 0 19px 0;
+ text-align: center;
+ margin-top: 30px;
+ font:var(--second-font);
+ font-size: 18px;
+ cursor: pointer;
+}
+.title .btn:hover i{
+     margin-left: 40px;
+     color: transparent;
+     transition: 0.4s;
+}
+.title .btn i{
+  font-size: 13px;
+  margin-left: 20px;
+}
+
+.search{
+    background-color: white;
+    padding: 15px;
+    width: 100%;
+    position:fixed;
+    top: 0;
+    right: 0;
+    display: none; 
+    
+}
+
+.search input{
+   width: 50%;
+   border-radius:25px;
+   height: 50px;
+   font:var(--second-font);
+   padding: 5px 20px;
+   margin:0px 300px;
+   border: 2px solid var(--background-color);
+}
+
+.search i{
+    font-size: 30px;
+    color: var(--hover-color);
+}
+/*************header****************/
+header .container{
+    padding:10px 20px;
+    font:var(--second-font)
+}
+header .container .one{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5px;
+}
+header .container .one .logo{
+    text-decoration: none;
+    font: var(--main-font);
+    color: black;
+    font-size: 33px;
+}
+header .container .one li .fa-list{
+  display: none;
+}
+header .container .one .two,header .container .one .two .three{
+     list-style: none;
+    display: flex;
+    gap: 30px;
+}
+header .container .one .two .s:hover,header .container .one .two .active{
+    color: var(--hover-color);
+    cursor: pointer;
+}
+header .container .one .two .three{
+    gap: 10px;
+    margin-left: 20px;
+}
+header .container .one .two .no{
+   display: none;
+}
+header .container .one .two .three i{
+    cursor: pointer;
+}
+body:has(header .container .one .two .three .fa:hover){
+    margin-top: 70px;
+}
+header .container .one .two .three .fa:hover +.search {       
+        display:block;   
+}
+header .container .one .two li{
+   position: relative;
+}
+header .container .one .two li:not(:last-of-type) ul{
+    background-color: white;
+    padding:8px 0px;
+    border:1px solid var(--hover-color);
+    border-radius: 5px;
+    list-style: none;
+    width: 150px;
+    font-size: 15px;
+    display: none;
+    position: absolute;
+    top:35px;
+    z-index: 200;
+}
+header .container .one .two li .u1:hover + .two-1{
+  display: block;
+}
+header .container .one .two li .u2:hover + .two-2{
+  display: block;
+}
+header .container .one .two li .u3:hover + .two-3{
+  display: block;
+}
+header .container .one .two li .u4:hover + .two-4{
+  display: block;
+}
+
+
+header .container .one .two li:not(:last-of-type) ul li{
+  padding: 5px 10px;
+}
+header .container .one .two li:not(:last-of-type) ul li:hover{
+
+ background-color: var(--background-color);
+}
+header .container .one .two li:not(:last-of-type) ul li a{
+   text-decoration: none;
+   color: black;
+}
+ /*************landing*******************/
+.landing{
+    padding: 10px;
+   
+}
+.landing .container{
+    width: 100%;
+     height: 90vh;
+    background-image: url(../images/1.jpg);
+    background-repeat: no-repeat;
+    background-size: 56%;
+    background-position: right bottom;
+    display: flex;
+   
+}
+.landing .container .inf{
+   height: 100%;
+   width: 60%;
+   background-color: rgba(246, 245, 242,0.17);
+   padding-top: 130px;
+   box-shadow: 600px 0 1px rgba(246, 245, 242,0.08);
+   
+}
+.landing .container .inf h5{
+ font-size: 83px;
+font-weight: 100;
+
+}
+.landing .container .inf p{
+  font:var(--second-font);
+  color:var(--hover-color);
+  font-size:18px;
+  width: 85%;
+  padding: 25px 0px;
+}
+.landing .container .inf .btn{
+background-color: var(--hover-color);
+width: 200px;
+ padding: 19px 10px 19px 30px;
+ text-align: center;
+ margin-top: 40px;
+ color: white;
+ font:var(--second-font);
+ font-size: 18px;
+ cursor: pointer;
+}
+.landing .container .inf .btn:hover i{
+     margin-left: 40px;
+     color: transparent;
+     transition: 0.4s;
+}
+.landing .container .inf .btn i{
+  font-size: 13px;
+  margin-left: 20px;
+}
+/***************icons******************/
+.icons{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    padding: 10px;
+    height: 300px;
+    align-items: center;
+    gap: 10px;
+}
+.icons .i1{
+    width: 250px;
+    display: flex;
+    align-items: center;
+}
+.icons .i1 span{
+  font-size: 25px;
+  padding: 15px 10px;
+  text-transform: uppercase;
+  
+}
+.icons .i1  i{
+    color: var(--hover-color);
+    font-size: 36px;
+}
+.icons .i1 .d1{
+    display: inline-block;
+    border: 1px solid var(--hover-color);
+    padding: 25px;
+    border-radius: 50%;
+}
+/**************************about us****************************/
+.aboutus{
+    min-height: 100vh ;  
+    padding: 10px;
+}
+.aboutus .container{
+    width: 99%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 80px;
+    padding: 30px 0;
+}
+
+.aboutus .img img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.aboutus .data{
+   width: 90%;
+}
+.aboutus .data h1{
+    font-size: 70px;
+    font-weight: 100;
+    letter-spacing: 4px;
+}
+.aboutus .data p {
+    font:var(--second-font);
+  color:var(--hover-color);
+  font-size:17px;
+  line-height: 1.5;
+}
+.aboutus .data .btn{
+width: 200px;
+ padding: 19px 10px 19px 30px;
+ text-align: center;
+ margin-top: 30px;
+ font:var(--second-font);
+ font-size: 18px;
+ cursor: pointer;
+ border: 1px solid black;
+}
+.aboutus .data .btn:hover i{
+     margin-left: 40px;
+     color: transparent;
+     transition: 0.4s;
+}
+.aboutus .data .btn i{
+  font-size: 13px;
+  margin-left: 20px;
+}
+/******************featured****************/
+.featured{
+   height: 100vh;
+   margin: 30px 0;
+}
+
+.featured .container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+}
+.featured .container .card{
+    width: 100%;
+    cursor: pointer;
+     position: relative;
+}
+
+.featured .container .card img{
+    width: 100%;
+    height:450px;
+}
+.featured .container .card figcaption{
+   font-size: 30px;
+   color: var(--hover-color);
+   padding: 15px 5px;
+}
+.featured .container .card span{
+   font-size: 20px;
+   padding: 0 5px;
+}
+.featured .container .card .add{
+  padding-top:5px;
+  display: none;
+  font-size: 15px;
+}
+.featured .container .card:hover .price{
+   position: absolute;
+   bottom: 13px;
+   color: transparent;
+   transition: 0.3s;
+   
+}
+.featured .container .card:hover img{
+    transform: scale(0.9);
+     transition: 0.4s;
+}
+.featured .container .card:hover .add{
+   display: block;
+}
+/************info******************************/
+
+.info .container{
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     gap: 40px;
+     padding: 50px;
+     margin: 60px;
+     text-align: center;
+}
+.info .container i{
+     font-size: 90px;
+     font-weight: 900;
+     color:var(--nav-font-color);
+     opacity: 0.4;
+}
+.info .container q{
+     font-size: 25px;
+     letter-spacing: 1px;
+     line-height: 1.5;
+    width: 70%;
+}
+.info .container span{
+    color:var(--nav-font-color);
+   
+}
+/****************room******************/
+.rooms{
+  
+}
+.rooms .container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+    padding: 10px;
+
+}
+.rooms .container .room{
+     width: 100%;
+    cursor: pointer;
+   position: relative;
+   overflow: hidden;
+}
+.rooms .container .room:hover  .detail {
+   transform: translateY(-100%);
+   opacity: 1;
+   transition: 0.8s;
+}
+.rooms .container .room figcaption{
+      font-size: 30px;
+   padding: 15px 5px;
+}
+.rooms .container .room img{
+   width: 100%;
+    height:85vh;
+}
+.rooms .container .room .detail{
+  position: absolute;
+   padding: 40px;
+   letter-spacing: 1px;
+   background-color: white;
+    opacity: 0;
+    transform: translateY(0);
+    transition: transform 0.8s ease;
+   
+}
+.rooms .container .room .detail h2{
+  font-weight: 100;
+  font-size: 30px;
+  padding: 15px 0;
+}
+.rooms .container .room .detail p{
+   font-size: 18px;
+   color:#353535;
+   line-height: 1.5;
+}
+.rooms .container .room .detail ul{
+   padding: 20px 40px;
+    font-size: 20px;
+   color:#353535;
+   line-height: 1.3;
+}
+
+.rooms .container .room .detail  a{
+     padding: 40px;
+    font-size: 20px;
+    color: black;
+}
+/**************************offer********************************/
+.offer{
+    display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     height: 90vh;
+}
+.offer .container{
+     padding: 50px;
+     margin: 60px;
+     width: 55%;
+}
+.offer .container h2{
+     font-size: 50px;
+     font-weight: 100;
+    text-transform:uppercase;
+}
+.offer .container .text{
+   width: 110%;
+   padding: 20px 30px;
+   font-size: 20px;
+   margin: 20px 0;
+   border:none;
+   font: var(--second-font);
+   font-style: italic !important;
+}
+.offer .container .btn{
+     width: 110%;
+     padding: 20px;
+     background-color: black;
+     color: white;
+     font: var(--second-font);
+     letter-spacing: 2px;
+}
+/***********************articles*******************/
+.article{
+  height: 100vh;
+}
+.article .container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+    padding: 10px;
+
+}
+.article .container .art{
+     width: 100%;
+    cursor: pointer;
+}
+.article .container .art img{
+    width: 100%;
+    height:30vh;
+}
+.article .container .art .detail{
+   padding: 25px 0;
+   letter-spacing: 1px;
+   
+}
+.article .container .art .detail h2{
+  font-weight: 100;
+  font-size: 30px;
+   
+}
+.article .container .art .detail h2:hover{
+ color: var(--hover-color);
+  
+}
+.article .container .art .detail p{
+   font-size: 20px;
+   color:#353535;
+   line-height: 1.5;
+   padding: 19px 0;
+}
+
+.article .container .art .detail  a{
+    font-size: 15px;
+    color: black;
+    font-style: italic;
+    text-transform: uppercase;
+}
+.article .container .art .detail  a:hover{
+  text-decoration: none;
+}
+/********************nav**************************/
+nav{
+   height:100px;
+   border-top: 1px solid var(--nav-font-color);
+   border-bottom: 1px solid var(--nav-font-color);
+}
+nav .container{
+ padding: 30px 70px;
+}
+nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+}
+nav ul li a {
+     text-decoration: none;
+     color: var(--nav-font-color);
+     font-size: 35px;
+     letter-spacing: 2px;
+}
+nav ul li:hover a , 
+nav ul li:hover span {
+     color: black;
+     transition: 0.5s;
+}
+nav ul li .f{
+     font-size: 20px;
+}
+
+nav ul li .dark {
+     color: var(--hover-color);
+     font: var(--second-font);
+     font-size: 40px;
+}
+
+/**************footer*****************/
+footer{
+   height: 80vh;
+   padding: 40px 0px;
+}
+footer .container{
+  height: 90%;
+  padding: 10px;
+     display: grid;
+     grid-template-columns: repeat(4,1fr);
+     align-content: center;
+     gap: 80px;
+}
+footer .container .list1 span{
+    font: var(--main-font);
+    color: black;
+    font-size: 33px;
+}
+footer .container .list1 p{
+  font-size: 20px;
+   color:#353535;
+   line-height: 1.3;
+   padding: 19px 0;
+}
+
+
+footer .container .list2 span {
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: 100;
+    letter-spacing: 1px;
+}
+footer .container .list2 ul {
+   list-style: none;
+   padding-top: 10px;
+}
+footer .container .list2 ul  li{
+   padding: 10px 0px;
+    font-size: 17px;
+}
+footer .container .list2 ul li a {
+   color: #353535;
+   text-decoration: none;
+   font: var(--second-font);
+  font-size: 16px;
+}
+
+/*******************responsive*************************//*****************************************************************/
+
+ @media (max-width: 1024px) {
+    .title{
+    display: block;
+    padding: 0px;
+}
+
+.title .btn{
+margin: 10px;
+}
+  header .container .one .two{
+    display: none;
+}
+header .container .one li .fa-list{
+  display: flex;
+}
+header .container .one li .fa-list:hover + .two, header .container .one .two:hover{
+    height: 100vh;
+   width: 400px;
+   flex-basis: 1;
+   display: flex;
+   flex-direction: column;
+   background-color: white;
+   position: absolute;
+   right: -10px;
+   z-index: 300;
+    padding: 20px;
+    transform: translateX(0);
+    opacity: 1;
+}
+header .container .one .two .no{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header .container .one .two .three{
+   display: none;
+}
+
+
+ /*************landing*******************/
+.landing .container{
+    background-size: cover;
+   
+}
+.landing .container .inf{
+   width: 100%; 
+}
+.landing .container .inf h5{
+  font-size: 70px;
+}
+.landing .container .inf p{
+  color:black;
+}
+/***************icons******************/
+.icons{
+    grid-template-columns: repeat(2,1fr);
+    padding: 60px 0;
+}
+.icons .i1{
+    width: 80%;
+}
+.icons .i1 span{
+  font-size: 27px;
+  
+}
+.icons .i1  i{
+  
+    font-size: 25px;
+}
+
+/**************************about us****************************/
+
+.aboutus .container{
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.aboutus .img img{
+    height: auto;
+}
+.aboutus .container .data{
+   padding: 30px;
+}
+
+
+/******************featured****************/
+.featured{
+  margin: 100px 0px;
+}
+.featured .container{
+  display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+.featured .container .no{
+  display: none;
+}
+
+.featured .container .card img{
+    height: 400px;
+}
+
+/************info******************************/
+
+.info {
+     margin: 100px 0px;
+}
+
+
+/****************room******************/
+.rooms .no{
+  display: none;
+}
+.rooms .container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+
+}
+
+/**************************offer********************************/
+
+.offer .container{
+     padding: 0px;
+     margin: 0px;
+     width:75%;
+}
+
+
+/***********************articles*******************/
+.article{
+  height: fit-content;
+  padding: 30px 0px;
+}
+.article .container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+    padding: 10px;
+}
+.article .container .art img{
+    height:200px;
+}
+
+/********************nav**************************/
+
+nav .container{
+ padding: 30px;
+}
+
+/**************footer*****************/
+footer{
+   height: fit-content;
+}
+footer .container{
+     display: grid;
+     grid-template-columns: repeat(2,1fr);
+     gap: 30px;
+}
+  }
+   /*******************************//********************************************************************************************/
+   @media (max-width: 767px) {
+   
+     .title h1{
+      font-size: 50px;
+}
+
+ /*************landing*******************/
+
+.landing .container .inf h5{
+  font-size: 60px;
+}
+/***************icons******************/
+.icons{
+    grid-template-columns: 1fr;
+    height: fit-content;
+}
+.icons .i1{
+    padding: 10px;
+}
+
+
+/************info******************************/
+
+.info .container {
+    width: 100%;
+}
+
+
+/****************room******************/
+
+
+.rooms .container .room .detail p{
+  font-size: 18px;
+}
+.rooms .container .room .detail ul{
+  font-size: 15px;
+}
+
+/**************************offer********************************/
+
+.offer .container h2{
+     font-size: 40px;
+}
+
+
+/***********************articles*******************/
+.article{
+  padding: 30px 20px;
+}
+.article .container{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+.article .container .art .detail h2{
+    font-size: 25px;
+}
+.article .container .art .detail p{
+    font-size: 17px;
+}
+
+/********************nav**************************/
+nav{
+  height: fit-content;
+}
+nav ul {
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     gap: 10px;
+}
+   }
+
+   /*******************************//********************************************************************************************/
+   @media (max-width: 576px) {
+  
+    .title h1{
+      font-size: 19px;
+      font-weight: 900;
+      text-indent: 20px;
+}
+
+ /*************landing*******************/
+.landing .container .inf{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.landing .container .inf h5{
+  font-size: 35px;
+}
+.landing .container .inf p{
+  font-size: 15px;
+}
+/***************icons******************/
+.icons{
+    grid-template-columns: 1fr;
+    height: fit-content;
+}
+.icons .i1{
+    padding: 10px;
+}
+.icons .i1 span{
+    font-size: 17px;
+}
+
+/***********about us*********/
+.aboutus .data{
+   display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.aboutus .data h1{
+  font-size: 35px;
+}
+.aboutus .data p{
+ font-size: 15px;
+}
+/*******************featured*****************************/
+.featured{
+     height: fit-content;
+}
+.featured .container{
+  padding: 0px 10px ;
+  display: flex;
+  margin: 0;
+
+}
+
+.non{
+  display: none;
+}
+/************info******************************/
+.inf{
+  width: fit-content;
+  
+}
+.info .container {
+     width: 70%;
+     padding:0px;
+     margin: auto;
+}
+.info .container i {
+    font-size: 50px;
+}
+.info .container q {
+   font-size: 15px;
+}
+
+
+/****************room******************/
+
+
+.rooms .container  {
+  padding: 0px 10px ;
+  display: flex;
+  margin: 0;
+}
+
+/**************************offer********************************/
+.offer {
+  height: fit-content;
+}
+.offer .container{
+  margin: auto;
+  padding: 60px 0;
+}
+.offer .container h2{
+     font-size: 20px;
+}
+   }
